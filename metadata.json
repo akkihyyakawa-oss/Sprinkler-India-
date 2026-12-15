@@ -1,0 +1,6 @@
+{
+  "name": "Sprinkler India",
+  "description": "Smart Irrigation. Better Farming. Modern agricultural drip irrigation, sprinkler systems, pipes, filters, and farm irrigation planning in Maharashtra, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
