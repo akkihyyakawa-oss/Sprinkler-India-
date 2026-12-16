@@ -1,11 +1,11 @@
 export const SITE_CONFIG = {
-  brandName: 'SPRINKLER INDIA',
-  displayName: 'Sprinkler India',
+  brandName: 'THE SPRINKLER INDIA',
+  displayName: 'The Sprinkler India',
   domain: 'sprinklerindia.com',
   url: 'https://sprinklerindia.com',
   tagline: 'Smart Irrigation. Better Farming.',
   description:
-    'Modern agricultural drip irrigation, sprinkler systems, irrigation pipes, filters, and custom farm irrigation solutions in Maharashtra, India.',
+    'The Sprinkler India — modern agricultural drip irrigation, sprinkler systems, irrigation pipes, filters, and custom farm irrigation solutions in Maharashtra, India.',
   phoneDisplay: '+91 98671 36886',
   phoneRaw: '+919867136886',
   whatsappNumber: '919867136886',

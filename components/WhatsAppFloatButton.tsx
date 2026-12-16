@@ -32,7 +32,7 @@ export default function WhatsAppFloatButton() {
         href={quickWhatsapp}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Sprinkler India on WhatsApp"
+        aria-label="Chat with The Sprinkler India on WhatsApp"
         className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#15803D] text-white shadow-lg transition-transform duration-150 hover:scale-105 hover:bg-[#16A34A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] focus-visible:ring-offset-2 sm:w-auto sm:gap-2 sm:px-4"
       >
         <MessageCircle className="h-5 w-5 shrink-0" />

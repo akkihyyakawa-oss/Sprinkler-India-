@@ -287,13 +287,13 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       officeHeading: 'Maharashtra Office',
       rightsReserved: 'All rights reserved.',
       whatsappPrefill:
-        'Hello Sprinkler India, I visited sprinklerindia.com and would like to discuss irrigation systems for my farm.',
+        'Hello The Sprinkler India, I visited sprinklerindia.com and would like to discuss irrigation systems for my farm.',
     },
     whatsappFloat: {
       enquiryLabel: 'Enquiry',
       whatsappLabel: 'WhatsApp',
       quickMessage:
-        'Hello Sprinkler India, I would like information on drip & sprinkler irrigation systems.',
+        'Hello The Sprinkler India, I would like information on drip & sprinkler irrigation systems.',
     },
     categories: {
       drip: {
@@ -337,7 +337,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       heroHeadline:
         'Precision drip and sprinkler systems engineered for modern Indian farms.',
       heroDescription:
-        "Sprinkler India supplies UV-stabilized drip laterals, heavy-duty brass and mini sprinklers, HDPE/PVC irrigation pipes, and filtration assemblies tailored for Maharashtra's crops and water conditions.",
+        "The Sprinkler India supplies UV-stabilized drip laterals, heavy-duty brass and mini sprinklers, HDPE/PVC irrigation pipes, and filtration assemblies tailored for Maharashtra's crops and water conditions.",
       heroPrimaryCta: 'Explore Irrigation Products',
       heroSecondaryCta: 'Plan Your Farm System',
       rangeEyebrow: 'Complete Agricultural Irrigation Range',
@@ -394,21 +394,21 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           body: 'Straightforward quotes, transparent bills of materials, and direct phone or WhatsApp access to our irrigation team—no middlemen confusion.',
         },
       ],
-      ctaEyebrow: 'Speak With Sprinkler India',
+      ctaEyebrow: 'Speak With The Sprinkler India',
       ctaHeadline: 'Ready to plan drip or sprinkler irrigation for your next season?',
       ctaDescription:
         'Share your crop, farm acreage, and district in Maharashtra. We will prepare a clear product recommendation and itemized quotation.',
       ctaConsultation: 'Request Free Consultation',
       ctaWhatsApp: 'WhatsApp Now',
       whatsappMessage:
-        'Hello Sprinkler India, I would like to discuss drip or sprinkler irrigation options for my farm in Maharashtra.',
+        'Hello The Sprinkler India, I would like to discuss drip or sprinkler irrigation options for my farm in Maharashtra.',
     },
     about: {
-      eyebrow: 'About Sprinkler India · Maharashtra, India',
+      eyebrow: 'About The Sprinkler India · Maharashtra, India',
       headline:
         'Built for modern Maharashtra agriculture, grounded in hydraulic precision.',
       intro:
-        'Sprinkler India is a newly established agricultural irrigation venture based in Maharashtra, created with one practical purpose: making dependable drip irrigation, sprinkler systems, pipes, and filtration straightforward for farmers to plan, purchase, and maintain.',
+        'The Sprinkler India is a newly established agricultural irrigation venture based in Maharashtra, created with one practical purpose: making dependable drip irrigation, sprinkler systems, pipes, and filtration straightforward for farmers to plan, purchase, and maintain.',
       visionLabel: 'Our Vision',
       visionTitle: 'Smart Irrigation. Better Farming.',
       visionBody:
@@ -449,7 +449,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       browseProducts: 'Browse Products',
       talkOnWhatsApp: 'Talk on WhatsApp',
       whatsappMessage:
-        'Hello Sprinkler India, I read about your company on sprinklerindia.com and would like to connect.',
+        'Hello The Sprinkler India, I read about your company on sprinklerindia.com and would like to connect.',
       workflowSteps: [
         {
           step: '01.',
@@ -527,7 +527,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       pipeSizing: 'Indicative Pipe Sizing',
       filtrationLabel: 'Recommended Filtration',
       agronomicNoteLabel: 'Agronomic note:',
-      matchingComponents: 'Matching Sprinkler India Components',
+      matchingComponents: 'Matching The Sprinkler India Components',
       sendToForm: 'Send Plan to Enquiry Form',
       kitAdded: 'Kit Added',
       addKitToList: 'Add Kit to List',
@@ -569,7 +569,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       headline:
         'End-to-end farm irrigation planning, installation, and technical care',
       description:
-        'From sizing your first borewell filtration header to expanding multi-zone orchard drip lines across Maharashtra, Sprinkler India supports your farm at every stage.',
+        'From sizing your first borewell filtration header to expanding multi-zone orchard drip lines across Maharashtra, The Sprinkler India supports your farm at every stage.',
       items: [
         {
           number: '01.',
@@ -639,10 +639,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       chatWhatsApp: 'Chat on WhatsApp',
       callUs: 'Call Us',
       whatsappMessage:
-        'Hello Sprinkler India, I would like to book an irrigation consultation / layout discussion for my farm.',
+        'Hello The Sprinkler India, I would like to book an irrigation consultation / layout discussion for my farm.',
     },
     contact: {
-      eyebrow: 'Contact Sprinkler India',
+      eyebrow: 'Contact The Sprinkler India',
       headline: 'Get a clear irrigation quotation for your farm',
       description:
         'Call us directly, message us on WhatsApp with your crop and acreage, or fill out the enquiry form below. We serve agricultural growers across Maharashtra.',
@@ -674,7 +674,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ],
       otherDistrict: 'Other Maharashtra District',
       whatsappMessage:
-        'Hello Sprinkler India, I would like to request an irrigation quote for my farm in Maharashtra.',
+        'Hello The Sprinkler India, I would like to request an irrigation quote for my farm in Maharashtra.',
       formTitle: 'Send Your Irrigation Enquiry',
       formDescription:
         'Share your crop, acreage, and district in Maharashtra for tailored product guidance and pricing.',
@@ -709,7 +709,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       submittingLabel: 'Submitting Enquiry...',
       submitLabel: 'Submit Irrigation Enquiry',
       receivedBadge: 'Enquiry Received',
-      thankYouTitle: 'Thank you for contacting Sprinkler India',
+      thankYouTitle: 'Thank you for contacting The Sprinkler India',
       referencePrefix: 'Your enquiry reference is',
       contactBackPrefix: 'Our irrigation team will contact you on',
       duringHoursPrefix: 'during business hours',
@@ -743,7 +743,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       downloadList: 'Download List (.txt)',
       clearList: 'Clear List',
       whatsappHeader:
-        'Hello Sprinkler India, please share pricing & availability for these irrigation items:',
+        'Hello The Sprinkler India, please share pricing & availability for these irrigation items:',
     },
   },
 
@@ -776,13 +776,13 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       officeHeading: 'महाराष्ट्र कार्यालय',
       rightsReserved: 'सर्व हक्क राखीव.',
       whatsappPrefill:
-        'नमस्कार स्प्रिंकलर इंडिया, मी sprinklerindia.com पाहिले आहे आणि माझ्या शेतासाठी सिंचन प्रणालीबद्दल माहिती हवी आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मी sprinklerindia.com पाहिले आहे आणि माझ्या शेतासाठी सिंचन प्रणालीबद्दल माहिती हवी आहे.',
     },
     whatsappFloat: {
       enquiryLabel: 'यादी',
       whatsappLabel: 'व्हॉट्सॲप',
       quickMessage:
-        'नमस्कार स्प्रिंकलर इंडिया, मला ठिबक आणि तुषार सिंचन प्रणालीबद्दल माहिती व दरपत्रक हवे आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मला ठिबक आणि तुषार सिंचन प्रणालीबद्दल माहिती व दरपत्रक हवे आहे.',
     },
     categories: {
       drip: {
@@ -825,7 +825,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     home: {
       heroHeadline: 'आधुनिक भारतीय शेतीसाठी अचूक ठिबक आणि तुषार सिंचन प्रणाली.',
       heroDescription:
-        'स्प्रिंकलर इंडिया महाराष्ट्रातील पिके व पाण्याच्या स्थितीनुसार यूव्ही-स्थिर ठिबक लॅटरल्स, दर्जेदार ब्रास व मिनी स्प्रिंकलर्स, एचडीपीई/पीव्हीसी पाईप्स आणि फिल्टर संच पुरवते.',
+        'द स्प्रिंकलर इंडिया महाराष्ट्रातील पिके व पाण्याच्या स्थितीनुसार यूव्ही-स्थिर ठिबक लॅटरल्स, दर्जेदार ब्रास व मिनी स्प्रिंकलर्स, एचडीपीई/पीव्हीसी पाईप्स आणि फिल्टर संच पुरवते.',
       heroPrimaryCta: 'सिंचन उत्पादने पहा',
       heroSecondaryCta: 'शेताचा सिंचन आराखडा बनवा',
       rangeEyebrow: 'संपूर्ण कृषी सिंचन श्रेणी',
@@ -882,20 +882,20 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           body: 'पारदर्शक दरपत्रक, स्पष्ट साहित्य यादी आणि मध्यस्थांशिवाय आमच्या सिंचन टीमशी थेट फोन किंवा व्हॉट्सॲप संवाद.',
         },
       ],
-      ctaEyebrow: 'स्प्रिंकलर इंडियाशी संवाद साधा',
+      ctaEyebrow: 'द स्प्रिंकलर इंडियाशी संवाद साधा',
       ctaHeadline: 'पुढील हंगामासाठी ठिबक किंवा तुषार सिंचनाचे नियोजन करायचे आहे का?',
       ctaDescription:
         'तुमचे पीक, क्षेत्रफळ (एकर) आणि महाराष्ट्रातील जिल्हा सांगा. आम्ही योग्य साहित्य शिफारस आणि स्पष्ट दरपत्रक तयार करून देऊ.',
       ctaConsultation: 'मोफत सल्ला मागवा',
       ctaWhatsApp: 'आता व्हॉट्सॲप करा',
       whatsappMessage:
-        'नमस्कार स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी ठिबक किंवा तुषार सिंचनाबद्दल माहिती हवी आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी ठिबक किंवा तुषार सिंचनाबद्दल माहिती हवी आहे.',
     },
     about: {
-      eyebrow: 'स्प्रिंकलर इंडियाबद्दल · महाराष्ट्र, भारत',
+      eyebrow: 'द स्प्रिंकलर इंडियाबद्दल · महाराष्ट्र, भारत',
       headline: 'आधुनिक महाराष्ट्र शेतीसाठी अचूक सिंचन अभियांत्रिकीचा पाया.',
       intro:
-        'स्प्रिंकलर इंडिया हा महाराष्ट्रात सुरू झालेला आधुनिक कृषी सिंचन उद्योग आहे. शेतकऱ्यांना विश्वासार्ह ठिबक सिंचन, तुषार संच, पाईप्स आणि फिल्ट्रेशनचे नियोजन, खरेदी व देखभाल सोपे करणे हा आमचा मुख्य उद्देश आहे.',
+        'द स्प्रिंकलर इंडिया हा महाराष्ट्रात सुरू झालेला आधुनिक कृषी सिंचन उद्योग आहे. शेतकऱ्यांना विश्वासार्ह ठिबक सिंचन, तुषार संच, पाईप्स आणि फिल्ट्रेशनचे नियोजन, खरेदी व देखभाल सोपे करणे हा आमचा मुख्य उद्देश आहे.',
       visionLabel: 'आमची दृष्टी (Vision)',
       visionTitle: 'स्मार्ट सिंचन. उत्तम शेती.',
       visionBody:
@@ -935,7 +935,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       browseProducts: 'उत्पादने पहा',
       talkOnWhatsApp: 'व्हॉट्सॲपवर बोला',
       whatsappMessage:
-        'नमस्कार स्प्रिंकलर इंडिया, मी तुमच्या कंपनीबद्दल माहिती वाचली आहे आणि मला अधिक माहिती हवी आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मी तुमच्या कंपनीबद्दल माहिती वाचली आहे आणि मला अधिक माहिती हवी आहे.',
       workflowSteps: [
         {
           step: '01.',
@@ -1012,7 +1012,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       pipeSizing: 'अंदाजित पाईप आकार',
       filtrationLabel: 'शिफारस केलेले फिल्टर',
       agronomicNoteLabel: 'कृषी टीप:',
-      matchingComponents: 'जुळणारे स्प्रिंकलर इंडिया साहित्य',
+      matchingComponents: 'जुळणारे द स्प्रिंकलर इंडिया साहित्य',
       sendToForm: 'हा आराखडा चौकशी फॉर्ममध्ये पाठवा',
       kitAdded: 'किट जोडले',
       addKitToList: 'किट यादीत जोडा',
@@ -1053,7 +1053,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       eyebrow: 'कृषी सिंचन सेवा',
       headline: 'शेती सिंचन नियोजन, बसवणी आणि तांत्रिक देखभालीची संपूर्ण सेवा',
       description:
-        'तुमच्या पहिल्या बोअरवेल फिल्टर युनिटपासून मोठ्या फळबाग ठिबक प्रकल्पापर्यंत, स्प्रिंकलर इंडिया प्रत्येक टप्प्यावर तुमच्या सोबत आहे.',
+        'तुमच्या पहिल्या बोअरवेल फिल्टर युनिटपासून मोठ्या फळबाग ठिबक प्रकल्पापर्यंत, द स्प्रिंकलर इंडिया प्रत्येक टप्प्यावर तुमच्या सोबत आहे.',
       items: [
         {
           number: '01.',
@@ -1123,10 +1123,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       chatWhatsApp: 'व्हॉट्सॲपवर चॅट करा',
       callUs: 'आम्हाला कॉल करा',
       whatsappMessage:
-        'नमस्कार स्प्रिंकलर इंडिया, मला माझ्या शेतासाठी सिंचन आराखडा व सल्लामसलत हवी आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या शेतासाठी सिंचन आराखडा व सल्लामसलत हवी आहे.',
     },
     contact: {
-      eyebrow: 'स्प्रिंकलर इंडियाशी संपर्क साधा',
+      eyebrow: 'द स्प्रिंकलर इंडियाशी संपर्क साधा',
       headline: 'तुमच्या शेतासाठी स्पष्ट सिंचन दरपत्रक मिळवा',
       description:
         'थेट फोन करा, पीक व क्षेत्रफळासह व्हॉट्सॲपवर संदेश पाठवा किंवा खालील चौकशी फॉर्म भरा. आम्ही संपूर्ण महाराष्ट्रातील शेतकऱ्यांना सेवा देतो.',
@@ -1158,7 +1158,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ],
       otherDistrict: 'महाराष्ट्रातील इतर जिल्हा',
       whatsappMessage:
-        'नमस्कार स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी सिंचन दरपत्रक हवे आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी सिंचन दरपत्रक हवे आहे.',
       formTitle: 'तुमची सिंचन चौकशी पाठवा',
       formDescription:
         'योग्य उत्पादन सल्ला व दरांसाठी तुमचे पीक, एकर क्षेत्र आणि महाराष्ट्रातील जिल्हा नोंदवा.',
@@ -1193,7 +1193,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       submittingLabel: 'चौकशी पाठवत आहे...',
       submitLabel: 'सिंचन चौकशी पाठवा',
       receivedBadge: 'चौकशी प्राप्त झाली',
-      thankYouTitle: 'स्प्रिंकलर इंडियाशी संपर्क साधल्याबद्दल धन्यवाद',
+      thankYouTitle: 'द स्प्रिंकलर इंडियाशी संपर्क साधल्याबद्दल धन्यवाद',
       referencePrefix: 'तुमचा चौकशी संदर्भ क्रमांक आहे',
       contactBackPrefix: 'आमची सिंचन टीम तुमच्याशी संपर्क साधेल',
       duringHoursPrefix: 'कामाच्या वेळेत',
@@ -1227,7 +1227,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       downloadList: 'यादी डाउनलोड करा (.txt)',
       clearList: 'यादी रिकामी करा',
       whatsappHeader:
-        'नमस्कार स्प्रिंकलर इंडिया, कृपया खालील सिंचन साहित्याचे दर व उपलब्धता कळवा:',
+        'नमस्कार द स्प्रिंकलर इंडिया, कृपया खालील सिंचन साहित्याचे दर व उपलब्धता कळवा:',
     },
   },
 
@@ -1260,13 +1260,13 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       officeHeading: 'महाराष्ट्र कार्यालय',
       rightsReserved: 'सर्वाधिकार सुरक्षित।',
       whatsappPrefill:
-        'नमस्ते स्प्रिंकलर इंडिया, मैंने sprinklerindia.com देखा है और अपने खेत के लिए सिंचाई प्रणाली के बारे में जानकारी चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैंने sprinklerindia.com देखा है और अपने खेत के लिए सिंचाई प्रणाली के बारे में जानकारी चाहता हूँ।',
     },
     whatsappFloat: {
       enquiryLabel: 'सूची',
       whatsappLabel: 'व्हाट्सएप',
       quickMessage:
-        'नमस्ते स्प्रिंकलर इंडिया, मुझे ड्रिप और स्प्रिंकलर सिंचाई प्रणाली की जानकारी और रेट चाहिए।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मुझे ड्रिप और स्प्रिंकलर सिंचाई प्रणाली की जानकारी और रेट चाहिए।',
     },
     categories: {
       drip: {
@@ -1309,7 +1309,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     home: {
       heroHeadline: 'आधुनिक भारतीय खेती के लिए सटीक ड्रिप और स्प्रिंकलर सिंचाई प्रणाली।',
       heroDescription:
-        'स्प्रिंकलर इंडिया महाराष्ट्र की फसलों और जल स्रोतों के अनुसार यूवी-स्थिर ड्रिप लैटरल, मजबूत ब्रास व मिनी स्प्रिंकलर, एचडीपीई/पीवीसी पाइप और फिल्ट्रेशन सिस्टम उपलब्ध कराती है।',
+        'द स्प्रिंकलर इंडिया महाराष्ट्र की फसलों और जल स्रोतों के अनुसार यूवी-स्थिर ड्रिप लैटरल, मजबूत ब्रास व मिनी स्प्रिंकलर, एचडीपीई/पीवीसी पाइप और फिल्ट्रेशन सिस्टम उपलब्ध कराती है।',
       heroPrimaryCta: 'सिंचाई उत्पाद देखें',
       heroSecondaryCta: 'अपने खेत की योजना बनाएं',
       rangeEyebrow: 'संपूर्ण कृषि सिंचाई श्रृंखला',
@@ -1366,20 +1366,20 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           body: 'पारदर्शी कोटेशन, स्पष्ट सामग्री सूची और बिना किसी बिचौलिए के हमारी सिंचाई टीम से सीधा फोन या व्हाट्सएप संपर्क।',
         },
       ],
-      ctaEyebrow: 'स्प्रिंकलर इंडिया से बात करें',
+      ctaEyebrow: 'द स्प्रिंकलर इंडिया से बात करें',
       ctaHeadline: 'क्या आप अगले सीजन के लिए ड्रिप या स्प्रिंकलर सिंचाई की योजना बना रहे हैं?',
       ctaDescription:
         'अपनी फसल, एकड़ क्षेत्र और महाराष्ट्र का जिला बताएं। हम सटीक उत्पाद सुझाव और स्पष्ट कोटेशन तैयार करेंगे।',
       ctaConsultation: 'निःशुल्क परामर्श लें',
       ctaWhatsApp: 'व्हाट्सएप करें',
       whatsappMessage:
-        'नमस्ते स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए ड्रिप या स्प्रिंकलर सिंचाई विकल्पों पर चर्चा करना चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए ड्रिप या स्प्रिंकलर सिंचाई विकल्पों पर चर्चा करना चाहता हूँ।',
     },
     about: {
-      eyebrow: 'स्प्रिंकलर इंडिया के बारे में · महाराष्ट्र, भारत',
+      eyebrow: 'द स्प्रिंकलर इंडिया के बारे में · महाराष्ट्र, भारत',
       headline: 'आधुनिक महाराष्ट्र कृषि के लिए सटीक हाइड्रोलिक इंजीनियरिंग पर आधारित।',
       intro:
-        'स्प्रिंकलर इंडिया महाराष्ट्र में स्थापित एक आधुनिक कृषि सिंचाई उद्यम है, जिसका स्पष्ट उद्देश्य किसानों के लिए विश्वसनीय ड्रिप सिंचाई, स्प्रिंकलर सिस्टम, पाइप और फिल्ट्रेशन की योजना, खरीद और देखभाल को सरल बनाना है।',
+        'द स्प्रिंकलर इंडिया महाराष्ट्र में स्थापित एक आधुनिक कृषि सिंचाई उद्यम है, जिसका स्पष्ट उद्देश्य किसानों के लिए विश्वसनीय ड्रिप सिंचाई, स्प्रिंकलर सिस्टम, पाइप और फिल्ट्रेशन की योजना, खरीद और देखभाल को सरल बनाना है।',
       visionLabel: 'हमारा दृष्टिकोण (Vision)',
       visionTitle: 'स्मार्ट सिंचाई। बेहतर खेती।',
       visionBody:
@@ -1419,7 +1419,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       browseProducts: 'उत्पाद देखें',
       talkOnWhatsApp: 'व्हाट्सएप पर बात करें',
       whatsappMessage:
-        'नमस्ते स्प्रिंकलर इंडिया, मैंने आपकी कंपनी के बारे में पढ़ा है और आपसे जुड़ना चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैंने आपकी कंपनी के बारे में पढ़ा है और आपसे जुड़ना चाहता हूँ।',
       workflowSteps: [
         {
           step: '01.',
@@ -1496,7 +1496,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       pipeSizing: 'अनुमानित पाइप साइज',
       filtrationLabel: 'अनुशंसित फिल्ट्रेशन',
       agronomicNoteLabel: 'कृषि नोट:',
-      matchingComponents: 'उपयुक्त स्प्रिंकलर इंडिया घटक',
+      matchingComponents: 'उपयुक्त द स्प्रिंकलर इंडिया घटक',
       sendToForm: 'यह योजना पूछताछ फॉर्म में भेजें',
       kitAdded: 'किट जुड़ गया',
       addKitToList: 'किट सूची में जोड़ें',
@@ -1537,7 +1537,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       eyebrow: 'कृषि सिंचाई सेवाएं',
       headline: 'संपूर्ण खेत सिंचाई योजना, इंस्टॉलेशन और तकनीकी देखभाल',
       description:
-        'आपके पहले बोरवेल फिल्टर हेडर से लेकर बड़े मल्टी-जोन बागवानी ड्रिप प्रोजेक्ट तक, स्प्रिंकलर इंडिया हर चरण में आपके साथ है।',
+        'आपके पहले बोरवेल फिल्टर हेडर से लेकर बड़े मल्टी-जोन बागवानी ड्रिप प्रोजेक्ट तक, द स्प्रिंकलर इंडिया हर चरण में आपके साथ है।',
       items: [
         {
           number: '01.',
@@ -1607,10 +1607,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       chatWhatsApp: 'व्हाट्सएप पर चैट करें',
       callUs: 'कॉल करें',
       whatsappMessage:
-        'नमस्ते स्प्रिंकलर इंडिया, मैं अपने खेत के लिए सिंचाई परामर्श / लेआउट चर्चा बुक करना चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने खेत के लिए सिंचाई परामर्श / लेआउट चर्चा बुक करना चाहता हूँ।',
     },
     contact: {
-      eyebrow: 'स्प्रिंकलर इंडिया से संपर्क करें',
+      eyebrow: 'द स्प्रिंकलर इंडिया से संपर्क करें',
       headline: 'अपने खेत के लिए स्पष्ट सिंचाई कोटेशन प्राप्त करें',
       description:
         'हमें सीधे कॉल करें, फसल और एकड़ की जानकारी के साथ व्हाट्सएप करें या नीचे दिया गया फॉर्म भरें। हम पूरे महाराष्ट्र के किसानों को सेवा देते हैं।',
@@ -1642,7 +1642,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ],
       otherDistrict: 'महाराष्ट्र का अन्य जिला',
       whatsappMessage:
-        'नमस्ते स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए सिंचाई कोटेशन चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए सिंचाई कोटेशन चाहता हूँ।',
       formTitle: 'अपनी सिंचाई पूछताछ भेजें',
       formDescription:
         'सटीक उत्पाद सलाह और मूल्य के लिए अपनी फसल, एकड़ क्षेत्र और महाराष्ट्र का जिला साझा करें।',
@@ -1677,7 +1677,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       submittingLabel: 'पूछताछ भेजी जा रही है...',
       submitLabel: 'सिंचाई पूछताछ भेजें',
       receivedBadge: 'पूछताछ प्राप्त हुई',
-      thankYouTitle: 'स्प्रिंकलर इंडिया से संपर्क करने के लिए धन्यवाद',
+      thankYouTitle: 'द स्प्रिंकलर इंडिया से संपर्क करने के लिए धन्यवाद',
       referencePrefix: 'आपका पूछताछ संदर्भ क्रमांक है',
       contactBackPrefix: 'हमारी सिंचाई टीम आपसे संपर्क करेगी',
       duringHoursPrefix: 'कार्य समय के दौरान',
@@ -1711,7 +1711,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       downloadList: 'सूची डाउनलोड करें (.txt)',
       clearList: 'सूची खाली करें',
       whatsappHeader:
-        'नमस्ते स्प्रिंकलर इंडिया, कृपया इन सिंचाई उपकरणों की कीमत और उपलब्धता बताएं:',
+        'नमस्ते द स्प्रिंकलर इंडिया, कृपया इन सिंचाई उपकरणों की कीमत और उपलब्धता बताएं:',
     },
   },
 };

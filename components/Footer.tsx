@@ -25,7 +25,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4 space-y-4">
-            <Link href="/" className="inline-block" aria-label="Sprinkler India Home">
+            <Link href="/" className="inline-block" aria-label="The Sprinkler India Home">
               <SprinklerBrandLogo size="md" theme="dark" />
             </Link>
             <p className="text-sm font-semibold tracking-wide text-[#7DD3FC]">
@@ -120,7 +120,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#91B5A7] sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} Sprinkler India ({SITE_CONFIG.domain}).{' '}
+            © {new Date().getFullYear()} The Sprinkler India ({SITE_CONFIG.domain}).{' '}
             {t.footer.rightsReserved}
           </p>
           <p>{t.brand.servingMaharashtra}</p>

@@ -11,8 +11,9 @@ import { SITE_CONFIG, NAV_LINKS } from './site-config';
 import { calculateIrrigationPlan } from './irrigation-planner';
 import { POST as submitEnquiry } from '../app/api/enquiry/route';
 
-test('site configuration matches Sprinkler India brand and official WhatsApp contact', () => {
-  assert.equal(SITE_CONFIG.brandName, 'SPRINKLER INDIA');
+test('site configuration matches The Sprinkler India brand and official WhatsApp contact', () => {
+  assert.equal(SITE_CONFIG.brandName, 'THE SPRINKLER INDIA');
+  assert.equal(SITE_CONFIG.displayName, 'The Sprinkler India');
   assert.equal(SITE_CONFIG.tagline, 'Smart Irrigation. Better Farming.');
   assert.equal(SITE_CONFIG.phoneDisplay, '+91 98671 36886');
   assert.equal(SITE_CONFIG.phoneRaw, '+919867136886');

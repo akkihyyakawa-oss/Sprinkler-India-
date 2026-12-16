@@ -22,12 +22,12 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-[#0B3D2E]/10">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 w-full max-w-full overflow-x-clip bg-white/95 backdrop-blur-md border-b border-[#0B3D2E]/10">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] rounded-md py-1"
-          aria-label="Sprinkler India Home"
+          className="inline-flex min-w-0 items-center gap-1.5 sm:gap-2 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] rounded-md py-1"
+          aria-label="The Sprinkler India Home"
           onClick={() => setMobileMenuOpen(false)}
         >
           <Image
@@ -37,9 +37,9 @@ export default function Navbar() {
             width={1536}
             height={1024}
             priority
-            sizes="(max-width: 640px) 54px, 72px"
+            sizes="(max-width: 640px) 44px, 60px"
             referrerPolicy="no-referrer"
-            className="h-9 sm:h-11 md:h-12 w-auto -ml-2 -mr-1.5 sm:-ml-2.5 sm:-mr-1 shrink-0 object-contain select-none"
+            className="h-8 sm:h-10 md:h-11 w-auto shrink-0 object-contain select-none"
           />
           <SprinklerBrandLogo size="sm" theme="light" />
         </Link>
@@ -66,37 +66,6 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-          {/* Clean EN / मराठी / हिन्दी Switcher */}
-          <div
-            role="group"
-            aria-label={t.nav.languageLabel}
-            className="inline-flex items-center rounded-lg border border-[#0B3D2E]/15 bg-[#F4F8F5] p-0.5"
-          >
-            <Globe
-              aria-hidden="true"
-              className="ml-1.5 mr-1 hidden h-3.5 w-3.5 text-[#547064] sm:inline-block shrink-0"
-            />
-            {LOCALE_OPTIONS.map((option) => {
-              const active = locale === option.id;
-              return (
-                <button
-                  key={option.id}
-                  type="button"
-                  onClick={() => setLocale(option.id)}
-                  aria-pressed={active}
-                  lang={option.htmlLang}
-                  className={`min-h-[30px] rounded-md px-2 py-1 text-xs font-semibold transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] ${
-                    active
-                      ? 'bg-[#0B3D2E] text-white shadow-xs'
-                      : 'text-[#365247] hover:text-[#0B3D2E]'
-                  }`}
-                >
-                  {option.shortLabel}
-                </button>
-              );
-            })}
-          </div>
-
           <Link
             href="/contact"
             className="hidden sm:inline-flex items-center justify-center rounded-lg bg-[#0B3D2E] px-4 py-2 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#15803D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] focus-visible:ring-offset-2 whitespace-nowrap shrink-0"
@@ -138,6 +107,43 @@ export default function Navbar() {
                 </Link>
               );
             })}
+
+            {/* Language Selector inside Collapsible Hamburger Menu */}
+            <div className="mt-3 border-t border-[#0B3D2E]/10 pt-3">
+              <div className="mb-2 flex items-center gap-2 px-1 text-xs font-semibold text-[#547064]">
+                <Globe aria-hidden="true" className="h-3.5 w-3.5" />
+                <span>{t.nav.languageLabel}</span>
+              </div>
+              <div
+                role="group"
+                aria-label={t.nav.languageLabel}
+                className="grid grid-cols-3 gap-1.5 rounded-lg border border-[#0B3D2E]/15 bg-[#F4F8F5] p-1"
+              >
+                {LOCALE_OPTIONS.map((option) => {
+                  const active = locale === option.id;
+                  return (
+                    <button
+                      key={option.id}
+                      type="button"
+                      onClick={() => {
+                        setLocale(option.id);
+                        setMobileMenuOpen(false);
+                      }}
+                      aria-pressed={active}
+                      lang={option.htmlLang}
+                      className={`min-h-[38px] rounded-md px-2 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] ${
+                        active
+                          ? 'bg-[#0B3D2E] text-white shadow-xs'
+                          : 'text-[#365247] hover:bg-white hover:text-[#0B3D2E]'
+                      }`}
+                    >
+                      {option.shortLabel}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
             <div className="pt-3">
               <Link
                 href="/contact"

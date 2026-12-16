@@ -15,6 +15,7 @@ import {
 import SprinklerBrandLogo from '@/components/SprinklerBrandLogo';
 import HeroWaterOverlay from '@/components/HeroWaterOverlay';
 import IrrigationPlanner from '@/components/IrrigationPlanner';
+import FaqSection from '@/components/FaqSection';
 import Reveal from '@/components/Reveal';
 import TiltCard from '@/components/TiltCard';
 import { useLanguage } from '@/components/LanguageContext';
@@ -81,7 +82,7 @@ export default function HomeContent() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
               <a
                 href="#product-range"
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#16A34A] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#15803D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DD3FC] focus-visible:ring-offset-2 focus-visible:ring-offset-[#06241B] whitespace-nowrap"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#16A34A] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#15803D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DD3FC] focus-visible:ring-offset-2 focus-visible:ring-offset-[#06241B]"
               >
                 <span>{t.home.heroPrimaryCta}</span>
                 <ArrowRight className="h-4 w-4 shrink-0" />
@@ -89,7 +90,7 @@ export default function HomeContent() {
 
               <a
                 href="#farm-planner"
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors duration-150 hover:bg-white/20 whitespace-nowrap"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors duration-150 hover:bg-white/20"
               >
                 <span>{t.home.heroSecondaryCta}</span>
               </a>
@@ -305,7 +306,10 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* 6. DIRECT CONSULTATION CONVERSION BAND */}
+      {/* 6. SEO FREQUENTLY ASKED QUESTIONS */}
+      <FaqSection />
+
+      {/* 7. DIRECT CONSULTATION CONVERSION BAND */}
       <section className="bg-[#0B3D2E] text-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">

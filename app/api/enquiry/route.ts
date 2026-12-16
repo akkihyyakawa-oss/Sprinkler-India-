@@ -45,7 +45,7 @@ export async function POST(req: NextRequest) {
         : [];
 
     const whatsappSummary = [
-      `Hello Sprinkler India, I submitted enquiry ${referenceId}.`,
+      `Hello The Sprinkler India, I submitted enquiry ${referenceId}.`,
       `Name: ${formData.fullName.trim()}`,
       `Mobile: +91 ${validation.normalizedPhone}`,
       `District: ${formData.district.trim()}, Maharashtra`,

@@ -12,14 +12,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.APP_URL || SITE_CONFIG.url),
   applicationName: SITE_CONFIG.displayName,
   title: {
-    default: 'Sprinkler India – Smart Irrigation. Better Farming.',
-    template: '%s | Sprinkler India',
+    default: 'The Sprinkler India – Smart Irrigation. Better Farming.',
+    template: '%s | The Sprinkler India',
   },
   description: SITE_CONFIG.description,
   authors: [{ name: SITE_CONFIG.displayName, url: SITE_CONFIG.url }],
   creator: SITE_CONFIG.displayName,
   publisher: SITE_CONFIG.displayName,
   keywords: [
+    'The Sprinkler India',
     'Sprinkler India',
     'drip irrigation Maharashtra',
     'agricultural sprinkler systems India',
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
-    title: 'Sprinkler India – Smart Irrigation. Better Farming.',
+    title: 'The Sprinkler India – Smart Irrigation. Better Farming.',
     description: SITE_CONFIG.description,
     url: SITE_CONFIG.url,
     type: 'website',
@@ -50,13 +51,13 @@ export const metadata: Metadata = {
         url: '/images/hero-maharashtra.jpg',
         width: 1200,
         height: 630,
-        alt: 'Sprinkler India – Smart Irrigation. Better Farming.',
+        alt: 'The Sprinkler India – Smart Irrigation. Better Farming.',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sprinkler India – Smart Irrigation. Better Farming.',
+    title: 'The Sprinkler India – Smart Irrigation. Better Farming.',
     description: SITE_CONFIG.description,
     images: ['/images/hero-maharashtra.jpg'],
   },
@@ -99,7 +100,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body
         suppressHydrationWarning
-        className="min-h-screen flex flex-col bg-white text-[#0B261D] selection:bg-[#0284C7]/15 selection:text-[#0B3D2E]"
+        className="min-h-screen w-full overflow-x-clip flex flex-col bg-white text-[#0B261D] selection:bg-[#0284C7]/15 selection:text-[#0B3D2E]"
       >
         <script
           type="application/ld+json"
@@ -108,7 +109,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LanguageProvider>
           <EnquiryProvider>
             <Navbar />
-            <main className="flex-1">{children}</main>
+            <main className="flex-1 w-full overflow-x-clip">{children}</main>
             <Footer />
             <EnquiryBasketDrawer />
             <WhatsAppFloatButton />

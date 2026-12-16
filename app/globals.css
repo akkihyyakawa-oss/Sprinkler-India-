@@ -9,12 +9,16 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   font-family: var(--font-sans);
   background-color: #ffffff;
   color: #0b261d;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -23,107 +27,114 @@ h1, h2, h3, h4, .font-display {
   font-family: var(--font-display);
 }
 
-@keyframes spray-left-high {
+@keyframes brand-text-enter {
   0% {
-    transform: translate(0, 0) scale(0.4);
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes brand-i-water-shimmer {
+  0%, 100% {
+    color: var(--brand-i-base, #0B3D2E);
+    text-shadow: none;
+  }
+  45%, 60% {
+    color: var(--brand-i-water, #0284C7);
+    text-shadow: 0 0 10px var(--brand-i-glow, rgba(2, 132, 199, 0.35));
+  }
+}
+
+@keyframes water-spray-left-outer {
+  0% {
+    transform: translate3d(0, 2px, 0) scale(0.35) rotate(-12deg);
     opacity: 0;
   }
   18% {
-    opacity: 1;
-  }
-  70% {
     opacity: 0.95;
   }
+  58% {
+    transform: translate3d(-9px, -11px, 0) scale(1) rotate(-32deg);
+    opacity: 0.92;
+  }
   100% {
-    transform: translate(-11px, -7px) scale(0.95);
+    transform: translate3d(-16px, -4px, 0) scale(0.4) rotate(-52deg);
     opacity: 0;
   }
 }
 
-@keyframes spray-left-mid {
+@keyframes water-spray-left-inner {
   0% {
-    transform: translate(0, 0) scale(0.45);
-    opacity: 0;
-  }
-  20% {
-    opacity: 1;
-  }
-  75% {
-    opacity: 0.85;
-  }
-  100% {
-    transform: translate(-14px, 3px) scale(0.75);
-    opacity: 0;
-  }
-}
-
-@keyframes spray-right-high {
-  0% {
-    transform: translate(0, 0) scale(0.4);
+    transform: translate3d(0, 2px, 0) scale(0.35) rotate(-6deg);
     opacity: 0;
   }
   18% {
-    opacity: 1;
-  }
-  70% {
     opacity: 0.95;
   }
-  100% {
-    transform: translate(11px, -7px) scale(0.95);
-    opacity: 0;
-  }
-}
-
-@keyframes spray-right-mid {
-  0% {
-    transform: translate(0, 0) scale(0.45);
-    opacity: 0;
-  }
-  20% {
-    opacity: 1;
-  }
-  75% {
-    opacity: 0.85;
-  }
-  100% {
-    transform: translate(14px, 3px) scale(0.75);
-    opacity: 0;
-  }
-}
-
-@keyframes spray-center-up {
-  0% {
-    transform: translate(0, 0) scale(0.35);
-    opacity: 0;
-  }
-  22% {
-    opacity: 1;
-  }
-  75% {
+  58% {
+    transform: translate3d(-5px, -14px, 0) scale(1) rotate(-18deg);
     opacity: 0.9;
   }
   100% {
-    transform: translate(0, -10px) scale(0.85);
+    transform: translate3d(-9px, -8px, 0) scale(0.4) rotate(-30deg);
     opacity: 0;
   }
 }
 
-@keyframes sprinkler-head-oscillate {
-  0%, 100% {
-    transform: rotate(-7deg);
+@keyframes water-spray-center {
+  0% {
+    transform: translate3d(0, 2px, 0) scale(0.4);
+    opacity: 0;
   }
-  50% {
-    transform: rotate(7deg);
+  20% {
+    opacity: 0.95;
+  }
+  60% {
+    transform: translate3d(0, -15px, 0) scale(1.05);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(0, -10px, 0) scale(0.45);
+    opacity: 0;
   }
 }
 
-@keyframes splash-ripple {
+@keyframes water-spray-right-inner {
   0% {
-    transform: scale(0.4);
-    opacity: 0.75;
+    transform: translate3d(0, 2px, 0) scale(0.35) rotate(6deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  58% {
+    transform: translate3d(5px, -14px, 0) scale(1) rotate(18deg);
+    opacity: 0.9;
   }
   100% {
-    transform: scale(1.65);
+    transform: translate3d(9px, -8px, 0) scale(0.4) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+@keyframes water-spray-right-outer {
+  0% {
+    transform: translate3d(0, 2px, 0) scale(0.35) rotate(12deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  58% {
+    transform: translate3d(9px, -11px, 0) scale(1) rotate(32deg);
+    opacity: 0.92;
+  }
+  100% {
+    transform: translate3d(16px, -4px, 0) scale(0.4) rotate(52deg);
     opacity: 0;
   }
 }
@@ -145,29 +156,62 @@ h1, h2, h3, h4, .font-display {
   }
 }
 
-.sprinkler-drop-l1 {
-  animation: spray-left-high 1.45s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+.brand-wordmark-animate {
+  animation: brand-text-enter 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
-.sprinkler-drop-l2 {
-  animation: spray-left-mid 1.55s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.32s;
+
+.brand-i-animate {
+  display: inline-block;
+  will-change: color;
+  animation: brand-i-water-shimmer 2.6s ease-in-out infinite;
 }
-.sprinkler-drop-r1 {
-  animation: spray-right-high 1.45s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.16s;
+
+.brand-i-theme-light {
+  --brand-i-base: #0B3D2E;
+  --brand-i-water: #0284C7;
+  --brand-i-glow: rgba(2, 132, 199, 0.35);
 }
-.sprinkler-drop-r2 {
-  animation: spray-right-mid 1.55s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.48s;
+
+.brand-i-theme-dark {
+  --brand-i-base: #FFFFFF;
+  --brand-i-water: #38BDF8;
+  --brand-i-glow: rgba(56, 189, 248, 0.45);
 }
-.sprinkler-drop-c {
-  animation: spray-center-up 1.35s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.24s;
+
+.water-droplet {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  margin-left: -1.5px;
+  width: 3px;
+  height: 4.5px;
+  border-radius: 9999px;
+  pointer-events: none;
+  will-change: transform, opacity;
 }
-.sprinkler-nozzle-head {
-  transform-origin: 18px 14px;
-  animation: sprinkler-head-oscillate 2.8s ease-in-out infinite;
+
+.water-droplet-lo-1 {
+  animation: water-spray-left-outer 1.7s cubic-bezier(0.2, 0.7, 0.4, 1) 0s infinite;
 }
-.sprinkler-ripple {
-  transform-origin: center;
-  animation: splash-ripple 1.8s ease-out infinite;
+.water-droplet-lo-2 {
+  animation: water-spray-left-outer 1.7s cubic-bezier(0.2, 0.7, 0.4, 1) 0.85s infinite;
 }
+.water-droplet-li-1 {
+  animation: water-spray-left-inner 1.6s cubic-bezier(0.2, 0.7, 0.4, 1) 0.25s infinite;
+}
+.water-droplet-c-1 {
+  animation: water-spray-center 1.5s cubic-bezier(0.2, 0.7, 0.4, 1) 0.55s infinite;
+}
+.water-droplet-ri-1 {
+  animation: water-spray-right-inner 1.6s cubic-bezier(0.2, 0.7, 0.4, 1) 0.15s infinite;
+}
+.water-droplet-ro-1 {
+  animation: water-spray-right-outer 1.7s cubic-bezier(0.2, 0.7, 0.4, 1) 0.42s infinite;
+}
+.water-droplet-ro-2 {
+  animation: water-spray-right-outer 1.7s cubic-bezier(0.2, 0.7, 0.4, 1) 1.27s infinite;
+}
+
 .hero-mist-particle {
   animation: hero-mist-drift 3.4s ease-out infinite;
 }
@@ -176,14 +220,13 @@ h1, h2, h3, h4, .font-display {
   html {
     scroll-behavior: auto;
   }
-  .sprinkler-drop-l1,
-  .sprinkler-drop-l2,
-  .sprinkler-drop-r1,
-  .sprinkler-drop-r2,
-  .sprinkler-drop-c,
-  .sprinkler-nozzle-head,
-  .sprinkler-ripple,
+  .brand-wordmark-animate,
+  .brand-i-animate,
+  .water-droplet,
   .hero-mist-particle {
     animation: none !important;
+  }
+  .water-droplet {
+    opacity: 0 !important;
   }
 }
