@@ -317,7 +317,7 @@ export default function ContactForm() {
                 {t.contact.districts[idx] ?? dist}
               </option>
             ))}
-            <option value="Other Maharashtra District">{t.contact.otherDistrict}</option>
+            <option value="Other Maharashtra / Goa Location">{t.contact.otherDistrict}</option>
           </select>
           {errors.district && (
             <p className="mt-1 text-xs font-medium text-red-700">{errors.district}</p>

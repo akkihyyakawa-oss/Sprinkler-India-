@@ -36,7 +36,8 @@ test('all locales define complete category, crop, soil, water source, and produc
     assert.equal(dict.home.coreServices.length, 4);
     assert.equal(dict.home.pillars.length, 3);
     assert.equal(dict.services.items.length, 5);
-    assert.equal(dict.contact.districts.length, 12);
+    assert.equal(dict.contact.districts.length, 13);
+    assert.match(dict.brand.businessHours, /10:30|१०:३०/);
 
     for (const cat of PRODUCT_CATEGORIES) {
       assert.ok(dict.categories[cat.id].name.trim().length > 0);

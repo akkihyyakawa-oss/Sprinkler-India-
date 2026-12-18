@@ -40,14 +40,14 @@ export default function SprinklerBrandLogo({
   return (
     <span
       className={`brand-wordmark-animate inline-block font-display font-extrabold leading-none tracking-[-0.01em] select-none whitespace-nowrap shrink-0 ${textSizeClass} ${className}`}
-      aria-label="THE SPRINKLER INDIA"
+      aria-label="The Sprinkler India"
     >
       <span className={`${primaryText} mr-[0.14em]`}>
-        THE SPR
+        The Spr
         <span className="relative inline-block">
           <span
             aria-hidden="true"
-            className={`pointer-events-none absolute left-1/2 bottom-[88%] -translate-x-1/2 w-0 h-0 overflow-visible select-none origin-bottom ${sprayScaleClass}`}
+            className={`pointer-events-none absolute left-1/2 bottom-[92%] -translate-x-1/2 w-0 h-0 overflow-visible select-none origin-bottom ${sprayScaleClass}`}
           >
             <span className={`water-droplet water-droplet-lo-1 ${dropletColorPrimary}`} />
             <span className={`water-droplet water-droplet-lo-2 ${dropletColorLight}`} />
@@ -57,13 +57,13 @@ export default function SprinklerBrandLogo({
             <span className={`water-droplet water-droplet-ro-1 ${dropletColorPrimary}`} />
             <span className={`water-droplet water-droplet-ro-2 ${dropletColorLight}`} />
           </span>
-          <span className={animatedIClass} data-animated-letter="I">
-            I
+          <span className={animatedIClass} data-animated-letter="i">
+            i
           </span>
         </span>
-        NKLER
+        nkler
       </span>{' '}
-      <span className={secondaryText}>INDIA</span>
+      <span className={secondaryText}>India</span>
     </span>
   );
 }

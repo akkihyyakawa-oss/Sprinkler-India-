@@ -48,7 +48,7 @@ export async function POST(req: NextRequest) {
       `Hello The Sprinkler India, I submitted enquiry ${referenceId}.`,
       `Name: ${formData.fullName.trim()}`,
       `Mobile: +91 ${validation.normalizedPhone}`,
-      `District: ${formData.district.trim()}, Maharashtra`,
+      `Location / District: ${formData.district.trim()}`,
       formData.farmAreaAcres.trim() ? `Farm Area: ${formData.farmAreaAcres.trim()} Acres` : '',
       formData.cropType.trim() ? `Crop: ${formData.cropType.trim()}` : '',
       `Requirement: ${formData.interest.trim()}`,

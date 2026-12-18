@@ -8,7 +8,6 @@ import {
   Phone,
   MessageCircle,
   Compass,
-  Wrench,
   ShieldCheck,
   Droplets,
 } from 'lucide-react';
@@ -322,14 +321,6 @@ export default function HomeContent() {
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row shrink-0">
-              <Link
-                href="/contact"
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#0B3D2E] transition-colors hover:bg-[#EAF5EE] whitespace-nowrap"
-              >
-                <Wrench className="h-4 w-4 shrink-0" />
-                <span>{t.home.ctaConsultation}</span>
-              </Link>
-
               <a
                 href={whatsappEnquiry}
                 target="_blank"

@@ -74,16 +74,30 @@ const jsonLd = {
   email: SITE_CONFIG.email,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Samarth Krupa Chawl, Room No. 06, Near DHP Imperial',
+    streetAddress: 'Samarth Krupa Building, Room No. 06, Near DHP Imperial',
     addressLocality: 'Dombivli (East)',
     addressRegion: 'Maharashtra',
     postalCode: '421201',
     addressCountry: 'IN',
   },
-  areaServed: {
-    '@type': 'State',
-    name: 'Maharashtra',
-  },
+  areaServed: [
+    {
+      '@type': 'State',
+      name: 'Maharashtra',
+    },
+    {
+      '@type': 'State',
+      name: 'Goa',
+    },
+  ],
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '10:30',
+      closes: '18:00',
+    },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -33,7 +33,7 @@ export default function EnquiryBasketDrawer() {
 
   const handleDownloadSummary = () => {
     const lines = [
-      'THE SPRINKLER INDIA — PRODUCT ENQUIRY LIST',
+      'The Sprinkler India — Product Enquiry List',
       `Tagline: ${t.brand.tagline}`,
       `Website: ${SITE_CONFIG.domain} | Phone: ${SITE_CONFIG.phoneDisplay} | Email: ${SITE_CONFIG.email}`,
       '------------------------------------------------------------',

@@ -38,8 +38,8 @@ export interface IrrigationRecommendation {
 export const CROP_OPTIONS: { id: CropType; label: string; regionNote: string }[] = [
   { id: 'sugarcane', label: 'Sugarcane', regionNote: 'Western Maharashtra & Kolhapur belt' },
   { id: 'grapes', label: 'Grapes', regionNote: 'Nashik, Sangli & Pune vineyards' },
-  { id: 'pomegranate', label: 'Pomegranate', regionNote: 'Solapur, Nashik & Ahmednagar' },
-  { id: 'onion', label: 'Onion & Garlic', regionNote: 'Nashik, Pune & Ahmednagar' },
+  { id: 'pomegranate', label: 'Pomegranate', regionNote: 'Solapur, Nashik & Ahilyanagar' },
+  { id: 'onion', label: 'Onion & Garlic', regionNote: 'Nashik, Pune & Ahilyanagar' },
   { id: 'cotton', label: 'Cotton', regionNote: 'Jalgaon, Marathwada & Vidarbha' },
   { id: 'banana', label: 'Banana', regionNote: 'Jalgaon & Solapur plantations' },
   { id: 'vegetables', label: 'Vegetables (Tomato, Chilli, Okra)', regionNote: 'All Maharashtra districts' },

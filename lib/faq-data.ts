@@ -64,7 +64,7 @@ export const FAQ_COPY: Record<Locale, FaqSectionCopy> = {
         id: 'where-sprinkler-irrigation-used-india',
         question: 'Where is sprinkler irrigation used in India?',
         answer:
-          'Sprinkler irrigation is widely used across Maharashtra (Nashik, Pune, Ahmednagar, Satara, Marathwada, and Vidarbha), Madhya Pradesh, Rajasthan, Gujarat, Haryana, Punjab, and Karnataka. It is especially effective for close-growing field crops like wheat, onion, garlic, soybean, gram, groundnut, and leafy vegetables, as well as undulating or sandy soils.',
+          'Sprinkler irrigation is widely used across Maharashtra (Nashik, Pune, Ahilyanagar, Satara, Marathwada, and Vidarbha), Goa, Madhya Pradesh, Rajasthan, Gujarat, Haryana, Punjab, and Karnataka. It is especially effective for close-growing field crops like wheat, onion, garlic, soybean, gram, groundnut, and leafy vegetables, as well as undulating or sandy soils.',
       },
       {
         id: 'water-sprinkler-home-garden',
@@ -128,7 +128,7 @@ export const FAQ_COPY: Record<Locale, FaqSectionCopy> = {
         id: 'where-sprinkler-irrigation-used-india',
         question: 'भारतात तुषार सिंचन कोठे वापरले जाते? (Where is sprinkler irrigation used in India?)',
         answer:
-          'महाराष्ट्रात (नाशिक, पुणे, अहमदनगर, सातारा, मराठवाडा, विदर्भ) तसेच मध्य प्रदेश, राजस्थान, गुजरात, हरियाणा, पंजाब आणि कर्नाटकमध्ये तुषार सिंचन मोठ्या प्रमाणावर वापरले जाते. कांदा, लसूण, गहू, सोयाबीन, हरभरा, भुईमूग व भाजीपाला तसेच उंच-सखल वा रेताड जमिनीसाठी हे अत्यंत उपयुक्त ठरते.',
+          'महाराष्ट्रात (नाशिक, पुणे, अहिल्यानगर, सातारा, कोकण व मराठवाडा) तसेच गोवा, मध्य प्रदेश, राजस्थान, गुजरात, हरियाणा, पंजाब आणि कर्नाटकमध्ये तुषार सिंचन मोठ्या प्रमाणावर वापरले जाते. कांदा, लसूण, गहू, सोयाबीन, हरभरा, भुईमूग व भाजीपाला तसेच उंच-सखल वा रेताड जमिनीसाठी हे अत्यंत उपयुक्त ठरते.',
       },
       {
         id: 'water-sprinkler-home-garden',
@@ -192,7 +192,7 @@ export const FAQ_COPY: Record<Locale, FaqSectionCopy> = {
         id: 'where-sprinkler-irrigation-used-india',
         question: 'भारत में स्प्रिंकलर सिंचाई कहां उपयोग की जाती है? (Where is sprinkler irrigation used in India?)',
         answer:
-          'भारत में स्प्रिंकलर सिंचाई महाराष्ट्र (नासिक, पुणे, अहमदनगर, सतारा, मराठवाड़ा, विदर्भ), मध्य प्रदेश, राजस्थान, गुजरात, हरियाणा, पंजाब और कर्नाटक में बड़े पैमाने पर उपयोग होती है। यह प्याज, लहसुन, गेहूं, सोयाबीन, चना, मूंगफली, सब्जियों और ऊंची-नीची या रेतीली जमीन के लिए बहुत कारगर है।',
+          'भारत में स्प्रिंकलर सिंचाई महाराष्ट्र (नासिक, पुणे, अहिल्यानगर, सतारा, कोंकण और मराठवाड़ा), गोवा, मध्य प्रदेश, राजस्थान, गुजरात, हरियाणा, पंजाब और कर्नाटक में बड़े पैमाने पर उपयोग होती है। यह प्याज, लहसुन, गेहूं, सोयाबीन, चना, मूंगफली, सब्जियों और ऊंची-नीची या रेतीली जमीन के लिए बहुत कारगर है।',
       },
       {
         id: 'water-sprinkler-home-garden',

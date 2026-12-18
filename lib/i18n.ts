@@ -88,7 +88,6 @@ export interface TranslationDictionary {
     ctaEyebrow: string;
     ctaHeadline: string;
     ctaDescription: string;
-    ctaConsultation: string;
     ctaWhatsApp: string;
     whatsappMessage: string;
   };
@@ -261,11 +260,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   en: {
     brand: {
       tagline: 'Smart Irrigation. Better Farming.',
-      locationShort: 'Maharashtra, India',
+      locationShort: 'Maharashtra & Goa, India',
       address:
-        'Samarth Krupa Chawl, Room No. 06, Near DHP Imperial, Dombivli (East), Maharashtra 421201, India',
-      businessHours: 'Monday – Saturday, 9:00 AM – 6:30 PM IST',
-      servingMaharashtra: 'Serving Agricultural Growers Across Maharashtra, India',
+        'Samarth Krupa Building, Room No. 06, Near DHP Imperial, Dombivli (East), Maharashtra 421201, India',
+      businessHours: 'Monday to Friday, 10:30 AM to 06:00 PM IST',
+      servingMaharashtra: 'Serving Agricultural Growers Across Maharashtra & Goa, India',
     },
     nav: {
       home: 'Home',
@@ -397,8 +396,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ctaEyebrow: 'Speak With The Sprinkler India',
       ctaHeadline: 'Ready to plan drip or sprinkler irrigation for your next season?',
       ctaDescription:
-        'Share your crop, farm acreage, and district in Maharashtra. We will prepare a clear product recommendation and itemized quotation.',
-      ctaConsultation: 'Request Free Consultation',
+        'Share your crop, farm acreage, and location. We will prepare a clear product recommendation and itemized quotation.',
       ctaWhatsApp: 'WhatsApp Now',
       whatsappMessage:
         'Hello The Sprinkler India, I would like to discuss drip or sprinkler irrigation options for my farm in Maharashtra.',
@@ -535,8 +533,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       crops: {
         sugarcane: { label: 'Sugarcane', regionNote: 'Western Maharashtra & Kolhapur belt' },
         grapes: { label: 'Grapes', regionNote: 'Nashik, Sangli & Pune vineyards' },
-        pomegranate: { label: 'Pomegranate', regionNote: 'Solapur, Nashik & Ahmednagar' },
-        onion: { label: 'Onion & Garlic', regionNote: 'Nashik, Pune & Ahmednagar' },
+        pomegranate: { label: 'Pomegranate', regionNote: 'Solapur, Nashik & Ahilyanagar' },
+        onion: { label: 'Onion & Garlic', regionNote: 'Nashik, Pune & Ahilyanagar' },
         cotton: { label: 'Cotton', regionNote: 'Jalgaon, Marathwada & Vidarbha' },
         banana: { label: 'Banana', regionNote: 'Jalgaon & Solapur plantations' },
         vegetables: {
@@ -655,29 +653,30 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       workingHoursLabel: 'Working Hours',
       whatsappNow: 'WhatsApp Now',
       callDirectly: 'Call Directly',
-      coverageTitle: 'Supply & Enquiry Coverage Across Maharashtra',
+      coverageTitle: 'Supply & Service Coverage Across Maharashtra & Goa',
       coverageDescription:
-        'We coordinate product supply and irrigation consultations for farmers across major agricultural belts in Maharashtra:',
+        'We supply irrigation equipment and coordinate technical support across Maharashtra districts and Goa:',
       districts: [
+        'Ahilyanagar',
+        'Sambhaji Nagar',
         'Pune',
-        'Nashik',
-        'Ahmednagar',
         'Satara',
         'Sangli',
         'Kolhapur',
-        'Solapur',
-        'Jalgaon',
-        'Chhatrapati Sambhajinagar',
-        'Nagpur',
-        'Latur',
-        'Baramati & Indapur',
+        'Nashik',
+        'Mumbai',
+        'Thane',
+        'Raigad',
+        'Ratnagiri',
+        'Sindhudurg',
+        'Goa',
       ],
-      otherDistrict: 'Other Maharashtra District',
+      otherDistrict: 'Other Maharashtra / Goa Location',
       whatsappMessage:
-        'Hello The Sprinkler India, I would like to request an irrigation quote for my farm in Maharashtra.',
+        'Hello The Sprinkler India, I would like to request an irrigation quote for my farm.',
       formTitle: 'Send Your Irrigation Enquiry',
       formDescription:
-        'Share your crop, acreage, and district in Maharashtra for tailored product guidance and pricing.',
+        'Share your crop, acreage, and district / region in Maharashtra or Goa for tailored product guidance and pricing.',
       shortlistedAttached: 'Shortlisted Products Attached',
       fullNameLabel: 'Full Name',
       fullNamePlaceholder: 'e.g., Rajesh Deshmukh',
@@ -685,7 +684,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       phonePlaceholder: '10-digit mobile number',
       emailFieldLabel: 'Email Address',
       optionalTag: '(Optional)',
-      districtLabel: 'District in Maharashtra',
+      districtLabel: 'District / Region (Maharashtra & Goa)',
       acresLabel: 'Approximate Farm Area (Acres)',
       acresPlaceholder: 'e.g., 4',
       cropLabel: 'Primary Crop(s)',
@@ -721,7 +720,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         fullName: 'Please enter your full name (at least 2 characters).',
         phone: 'Enter a valid 10-digit Indian mobile number.',
         email: 'Please enter a valid email address.',
-        district: 'Please select or enter your district in Maharashtra.',
+        district: 'Please select or enter your district or region.',
         farmAreaAcres: 'Enter a valid farm area in acres (between 0.1 and 5000).',
         interest: 'Please select the product or service you need.',
         message: 'Please share brief details about your farm or requirement (at least 10 characters).',
@@ -750,11 +749,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   mr: {
     brand: {
       tagline: 'स्मार्ट सिंचन. उत्तम शेती.',
-      locationShort: 'महाराष्ट्र, भारत',
+      locationShort: 'महाराष्ट्र व गोवा, भारत',
       address:
-        'समर्थ कृपा चाळ, खोली क्र. ०६, डीएचपी इम्पीरियल जवळ, डोंबिवली (पूर्व), महाराष्ट्र ४२१२०१, भारत',
-      businessHours: 'सोमवार – शनिवार, सकाळी ९:०० ते सायंकाळी ६:३०',
-      servingMaharashtra: 'संपूर्ण महाराष्ट्रातील शेतकऱ्यांच्या सेवेत',
+        'समर्थ कृपा बिल्डिंग, खोली क्र. ०६, डीएचपी इम्पीरियल जवळ, डोंबिवली (पूर्व), महाराष्ट्र ४२१२०१, भारत',
+      businessHours: 'सोमवार ते शुक्रवार, सकाळी १०:३० ते सायंकाळी ०६:००',
+      servingMaharashtra: 'महाराष्ट्र व गोव्यातील शेतकऱ्यांच्या सेवेत',
     },
     nav: {
       home: 'मुख्यपृष्ठ',
@@ -885,8 +884,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ctaEyebrow: 'द स्प्रिंकलर इंडियाशी संवाद साधा',
       ctaHeadline: 'पुढील हंगामासाठी ठिबक किंवा तुषार सिंचनाचे नियोजन करायचे आहे का?',
       ctaDescription:
-        'तुमचे पीक, क्षेत्रफळ (एकर) आणि महाराष्ट्रातील जिल्हा सांगा. आम्ही योग्य साहित्य शिफारस आणि स्पष्ट दरपत्रक तयार करून देऊ.',
-      ctaConsultation: 'मोफत सल्ला मागवा',
+        'तुमचे पीक, क्षेत्रफळ (एकर) आणि तुमचा जिल्हा किंवा विभाग सांगा. आम्ही योग्य साहित्य शिफारस आणि स्पष्ट दरपत्रक तयार करून देऊ.',
       ctaWhatsApp: 'आता व्हॉट्सॲप करा',
       whatsappMessage:
         'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी ठिबक किंवा तुषार सिंचनाबद्दल माहिती हवी आहे.',
@@ -1139,29 +1137,30 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       workingHoursLabel: 'कामाची वेळ',
       whatsappNow: 'आता व्हॉट्सॲप करा',
       callDirectly: 'थेट कॉल करा',
-      coverageTitle: 'संपूर्ण महाराष्ट्रात पुरवठा व सेवा क्षेत्र',
+      coverageTitle: 'महाराष्ट्र व गोवा कार्यक्षेत्र',
       coverageDescription:
-        'महाराष्ट्रातील प्रमुख कृषी जिल्ह्यांमधील शेतकऱ्यांसाठी आम्ही उत्पादन पुरवठा व सिंचन मार्गदर्शन करतो:',
+        'आम्ही महाराष्ट्र आणि गोव्यातील खालील प्रमुख जिल्हे व भागांमध्ये सिंचन साहित्य पुरवठा आणि तांत्रिक मार्गदर्शन देतो:',
       districts: [
+        'अहिल्यानगर',
+        'संभाजीनगर',
         'पुणे',
-        'नाशिक',
-        'अहिल्यानगर (अहमदनगर)',
         'सातारा',
         'सांगली',
         'कोल्हापूर',
-        'सोलापूर',
-        'जळगाव',
-        'छत्रपती संभाजीनगर',
-        'नागपूर',
-        'लातूर',
-        'बारामती आणि इंदापूर',
+        'नाशिक',
+        'मुंबई',
+        'ठाणे',
+        'रायगड',
+        'रत्नागिरी',
+        'सिंधुदुर्ग',
+        'गोवा',
       ],
-      otherDistrict: 'महाराष्ट्रातील इतर जिल्हा',
+      otherDistrict: 'महाराष्ट्र / गोव्यातील इतर भाग',
       whatsappMessage:
-        'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या महाराष्ट्रातील शेतासाठी सिंचन दरपत्रक हवे आहे.',
+        'नमस्कार द स्प्रिंकलर इंडिया, मला माझ्या शेतासाठी सिंचन दरपत्रक हवे आहे.',
       formTitle: 'तुमची सिंचन चौकशी पाठवा',
       formDescription:
-        'योग्य उत्पादन सल्ला व दरांसाठी तुमचे पीक, एकर क्षेत्र आणि महाराष्ट्रातील जिल्हा नोंदवा.',
+        'योग्य उत्पादन सल्ला व दरांसाठी तुमचे पीक, एकर क्षेत्र आणि जिल्हा किंवा विभाग नोंदवा.',
       shortlistedAttached: 'निवडलेली उत्पादने जोडली आहेत',
       fullNameLabel: 'पूर्ण नाव',
       fullNamePlaceholder: 'उदा. राजेश देशमुख',
@@ -1169,7 +1168,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       phonePlaceholder: '१० अंकी मोबाईल नंबर',
       emailFieldLabel: 'ईमेल पत्ता',
       optionalTag: '(ऐच्छिक)',
-      districtLabel: 'महाराष्ट्रातील जिल्हा',
+      districtLabel: 'जिल्हा / विभाग (महाराष्ट्र व गोवा)',
       acresLabel: 'अंदाजित शेती क्षेत्र (एकर)',
       acresPlaceholder: 'उदा. 4',
       cropLabel: 'मुख्य पीक / पिके',
@@ -1205,7 +1204,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         fullName: 'कृपया तुमचे पूर्ण नाव प्रविष्ट करा (किमान २ अक्षरे).',
         phone: 'कृपया वैध १० अंकी भारतीय मोबाईल नंबर टाका.',
         email: 'कृपया वैध ईमेल पत्ता प्रविष्ट करा.',
-        district: 'कृपया महाराष्ट्रातील तुमचा जिल्हा निवडा.',
+        district: 'कृपया तुमचा जिल्हा किंवा विभाग निवडा.',
         farmAreaAcres: 'कृपया वैध शेती क्षेत्रफळ (एकरमध्ये) प्रविष्ट करा.',
         interest: 'कृपया आवश्यक उत्पादन किंवा सेवा निवडा.',
         message: 'कृपया तुमच्या शेताची किंवा गरजेची थोडक्यात माहिती लिहा (किमान १० अक्षरे).',
@@ -1234,11 +1233,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   hi: {
     brand: {
       tagline: 'स्मार्ट सिंचाई। बेहतर खेती।',
-      locationShort: 'महाराष्ट्र, भारत',
+      locationShort: 'महाराष्ट्र और गोवा, भारत',
       address:
-        'समर्थ कृपा चॉल, कमरा नं. 06, डीएचपी इम्पीरियल के पास, डोंबिवली (पूर्व), महाराष्ट्र 421201, भारत',
-      businessHours: 'सोमवार – शनिवार, सुबह 9:00 से शाम 6:30 बजे तक',
-      servingMaharashtra: 'संपूर्ण महाराष्ट्र के किसानों की सेवा में',
+        'समर्थ कृपा बिल्डिंग, कमरा नं. 06, डीएचपी इम्पीरियल के पास, डोंबिवली (पूर्व), महाराष्ट्र 421201, भारत',
+      businessHours: 'सोमवार से शुक्रवार, सुबह 10:30 से शाम 06:00 बजे तक',
+      servingMaharashtra: 'महाराष्ट्र और गोवा के किसानों की सेवा में',
     },
     nav: {
       home: 'होम',
@@ -1369,8 +1368,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       ctaEyebrow: 'द स्प्रिंकलर इंडिया से बात करें',
       ctaHeadline: 'क्या आप अगले सीजन के लिए ड्रिप या स्प्रिंकलर सिंचाई की योजना बना रहे हैं?',
       ctaDescription:
-        'अपनी फसल, एकड़ क्षेत्र और महाराष्ट्र का जिला बताएं। हम सटीक उत्पाद सुझाव और स्पष्ट कोटेशन तैयार करेंगे।',
-      ctaConsultation: 'निःशुल्क परामर्श लें',
+        'अपनी फसल, एकड़ क्षेत्र और अपना जिला या क्षेत्र बताएं। हम सटीक उत्पाद सुझाव और स्पष्ट कोटेशन तैयार करेंगे।',
       ctaWhatsApp: 'व्हाट्सएप करें',
       whatsappMessage:
         'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए ड्रिप या स्प्रिंकलर सिंचाई विकल्पों पर चर्चा करना चाहता हूँ।',
@@ -1623,29 +1621,30 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       workingHoursLabel: 'कार्य समय',
       whatsappNow: 'व्हाट्सएप करें',
       callDirectly: 'सीधे कॉल करें',
-      coverageTitle: 'संपूर्ण महाराष्ट्र में आपूर्ति और सेवा क्षेत्र',
+      coverageTitle: 'महाराष्ट्र और गोवा में आपूर्ति और कार्य क्षेत्र',
       coverageDescription:
-        'हम महाराष्ट्र के प्रमुख कृषि क्षेत्रों में किसानों के लिए उत्पाद आपूर्ति और सिंचाई परामर्श समन्वित करते हैं:',
+        'हम महाराष्ट्र और गोवा के इन प्रमुख जिलों व क्षेत्रों में सिंचाई उपकरण आपूर्ति और तकनीकी सहायता प्रदान करते हैं:',
       districts: [
+        'अहिल्यानगर',
+        'संभाजीनगर',
         'पुणे',
-        'नासिक',
-        'अहिल्यानगर (अहमदनगर)',
         'सातारा',
         'सांगली',
         'कोल्हापुर',
-        'सोलापुर',
-        'जलगांव',
-        'छत्रपति संभाजीनगर',
-        'नागपुर',
-        'लातूर',
-        'बारामती और इंदापुर',
+        'नासिक',
+        'मुंबई',
+        'ठाणे',
+        'रायगढ़',
+        'रत्नागिरी',
+        'सिंधुदुर्ग',
+        'गोवा',
       ],
-      otherDistrict: 'महाराष्ट्र का अन्य जिला',
+      otherDistrict: 'महाराष्ट्र / गोवा का अन्य क्षेत्र',
       whatsappMessage:
-        'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने महाराष्ट्र स्थित खेत के लिए सिंचाई कोटेशन चाहता हूँ।',
+        'नमस्ते द स्प्रिंकलर इंडिया, मैं अपने खेत के लिए सिंचाई कोटेशन चाहता हूँ।',
       formTitle: 'अपनी सिंचाई पूछताछ भेजें',
       formDescription:
-        'सटीक उत्पाद सलाह और मूल्य के लिए अपनी फसल, एकड़ क्षेत्र और महाराष्ट्र का जिला साझा करें।',
+        'सटीक उत्पाद सलाह और मूल्य के लिए अपनी फसल, एकड़ क्षेत्र और जिला या क्षेत्र साझा करें।',
       shortlistedAttached: 'चयनित उत्पाद संलग्न हैं',
       fullNameLabel: 'पूरा नाम',
       fullNamePlaceholder: 'जैसे राजेश देशमुख',
@@ -1653,7 +1652,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       phonePlaceholder: '10 अंकों का मोबाइल नंबर',
       emailFieldLabel: 'ईमेल पता',
       optionalTag: '(वैकल्पिक)',
-      districtLabel: 'महाराष्ट्र में जिला',
+      districtLabel: 'जिला / क्षेत्र (महाराष्ट्र और गोवा)',
       acresLabel: 'अनुमानित खेत क्षेत्र (एकड़)',
       acresPlaceholder: 'जैसे 4',
       cropLabel: 'मुख्य फसलें',
@@ -1689,7 +1688,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         fullName: 'कृपया अपना पूरा नाम दर्ज करें (कम से कम 2 अक्षर)।',
         phone: 'कृपया एक मान्य 10 अंकों का भारतीय मोबाइल नंबर दर्ज करें।',
         email: 'कृपया एक मान्य ईमेल पता दर्ज करें।',
-        district: 'कृपया महाराष्ट्र में अपना जिला चुनें।',
+        district: 'कृपया अपना जिला या क्षेत्र चुनें।',
         farmAreaAcres: 'कृपया एकड़ में मान्य खेत क्षेत्र दर्ज करें।',
         interest: 'कृपया आवश्यक उत्पाद या सेवा चुनें।',
         message: 'कृपया अपने खेत या आवश्यकता का संक्षिप्त विवरण लिखें (कम से कम 10 अक्षर)।',

@@ -12,14 +12,18 @@ import { calculateIrrigationPlan } from './irrigation-planner';
 import { POST as submitEnquiry } from '../app/api/enquiry/route';
 
 test('site configuration matches The Sprinkler India brand and official WhatsApp contact', () => {
-  assert.equal(SITE_CONFIG.brandName, 'THE SPRINKLER INDIA');
+  assert.equal(SITE_CONFIG.brandName, 'The Sprinkler India');
   assert.equal(SITE_CONFIG.displayName, 'The Sprinkler India');
   assert.equal(SITE_CONFIG.tagline, 'Smart Irrigation. Better Farming.');
   assert.equal(SITE_CONFIG.phoneDisplay, '+91 98671 36886');
   assert.equal(SITE_CONFIG.phoneRaw, '+919867136886');
   assert.equal(SITE_CONFIG.whatsappNumber, '919867136886');
-  assert.equal(SITE_CONFIG.email, 'sprinklerindia@gmail.com');
-  assert.match(SITE_CONFIG.address, /Samarth Krupa Chawl.*Dombivli \(East\).*421201/);
+  assert.equal(SITE_CONFIG.email, 'thesprinklerindia@gmail.com');
+  assert.equal(SITE_CONFIG.businessHours, 'Monday to Friday, 10:30 AM to 06:00 PM IST');
+  assert.equal(SITE_CONFIG.serviceDistricts.length, 13);
+  assert.equal(SITE_CONFIG.serviceDistricts[0], 'Ahilyanagar');
+  assert.equal(SITE_CONFIG.serviceDistricts[12], 'Goa');
+  assert.match(SITE_CONFIG.address, /Samarth Krupa Building.*Dombivli \(East\).*421201/);
   assert.equal(NAV_LINKS.length, 4);
   assert.deepEqual(
     NAV_LINKS.map((l) => l.href),
